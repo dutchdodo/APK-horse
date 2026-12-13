@@ -45,7 +45,7 @@
 
 					
 					<p id="adres-information">
-						<a href="tel:+31201234567">+31 20 123 4567</a><br />
+						<a href="tel:+31623001283">+31 6 23 00 12 83</a><br />
 						<a href="mailto:info@acupunctuurpraktijkkan.nl">info@acupunctuurpraktijkkan.nl</a>
 					</p>
 				</address>
@@ -56,10 +56,10 @@
 				<h2 id="footer-legal-title">Bedrijfsgegevens</h2>
 				<dl>
 					<dt>KvK-nummer</dt>
-					<dd>12345678</dd>
+					<dd>73040762</dd>
 
 					<dt>BTW-nummer</dt>
-					<dd>NL123456789B01</dd>
+					<dd>NL001689078B17</dd>
 				</dl>
 			</section>
 		</div>	
